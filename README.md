@@ -10,5 +10,5 @@ I'm a Data Science student at the University of Pittsburgh with experience in co
 Python • SQL • Java • Pandas • NumPy • Matplotlib • Git
 
 ### 🤝 Let's Connect
-- [LinkedIn](https://linkedin.com/in/yaseen-benharrats)
+- [LinkedIn](https://www.linkedin.com/in/yaseen-benharrats)
 - [Email](mailto:yaseenbenharrats@gmail.com)
