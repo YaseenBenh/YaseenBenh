@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Yaseen Benharrats! 👋
 
-<!--
-**YaseenBenh/YaseenBenh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Science student at the University of Pittsburgh with experience in computational research and a passion for solving real-world problems through data.
 
-Here are some ideas to get you started:
+### 📊 Currently Working On
+- Data analytics and machine learning projects
+- Expanding my skills in data visualization and predictive modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+Python • SQL • Java • Pandas • NumPy • Matplotlib • Git
+
+### 🤝 Let's Connect
+- [LinkedIn](https://linkedin.com/in/yaseen-benharrats)
+- [Email](mailto:yaseenbenharrats@gmail.com)
