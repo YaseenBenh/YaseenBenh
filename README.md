@@ -5,9 +5,9 @@
 Background in computational research with interests in data analytics, predictive modeling, and sports analytics. Currently seeking Summer 2027 internships.
 
 ### ⚽ Featured Project
-**[BlueScout](https://bluescout.basic-calf-3387.chatgpt.site)** — Who would you sign with £50m? Compare players across 23 roles and test your starting XI for any of 96 clubs.
+**[BlueScout](https://bluescout.basic-calf-3387.chatgpt.site)** — Set a transfer budget, compare players across 23 roles, and see how a signing changes the starting lineup for any of 96 clubs across Europe’s top five leagues.
 
-I analyzed 130,641 appearances using Python, pandas and SQL. [Try the demo](https://bluescout.basic-calf-3387.chatgpt.site) with simulated data or [download the demo code](https://bluescout.basic-calf-3387.chatgpt.site/BlueScout-Demo.zip).
+I used Python, pandas, and SQL to analyze 130,641 appearances by 4,133 players. [Open BlueScout](https://bluescout.basic-calf-3387.chatgpt.site) · [Download the code](https://bluescout.basic-calf-3387.chatgpt.site/BlueScout-Demo.zip)
 
 ### 💻 Other Projects
 - [Movie Score Predictor](https://github.com/AdamLashnuk/movie_predictor) — Predicting movie ratings using machine learning.
