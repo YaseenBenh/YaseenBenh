@@ -12,8 +12,8 @@ I used Python, pandas, and SQL to analyze 130,641 appearances by 4,133 players.
 [Open BlueScout](https://bluescout.basic-calf-3387.chatgpt.site) · [View source on GitHub](https://github.com/YaseenBenh/BlueScout)
 
 ### 💻 Other Projects
-- [Movie Score Predictor](https://github.com/AdamLashnuk/movie_predictor) — Predicting movie ratings using machine learning.
 - [GutGuide](https://github.com/chrisachkar2023/GutGuide) — Personalized nutrition tracking for individuals with Crohn's disease.
+- [Movie Score Predictor](https://github.com/AdamLashnuk/movie_predictor) — Predicting movie ratings using machine learning.
 
 ### 🛠️ Tech Stack
 Python • SQL • R • Java • pandas • NumPy • scikit-learn • Git
