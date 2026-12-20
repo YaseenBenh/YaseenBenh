@@ -5,9 +5,11 @@
 Background in computational research with interests in data analytics, predictive modeling, and sports analytics. Currently seeking Summer 2027 internships.
 
 ### ⚽ Featured Project
-**[BlueScout](https://bluescout.basic-calf-3387.chatgpt.site)** — Set a transfer budget, compare players across 23 roles, and see how a signing changes the starting lineup for any of 96 clubs across Europe’s top five leagues.
+**[BlueScout](https://github.com/YaseenBenh/BlueScout)** — Set a transfer budget, compare players across 23 roles, and see how a signing changes the starting lineup for any of 96 clubs across Europe’s top five leagues.
 
-I used Python, pandas, and SQL to analyze 130,641 appearances by 4,133 players. [Open BlueScout](https://bluescout.basic-calf-3387.chatgpt.site) · [Download the code](https://bluescout.basic-calf-3387.chatgpt.site/BlueScout-Demo.zip)
+I used Python, pandas, and SQL to analyze 130,641 appearances by 4,133 players.
+
+[Open BlueScout](https://bluescout.basic-calf-3387.chatgpt.site) · [View source on GitHub](https://github.com/YaseenBenh/BlueScout)
 
 ### 💻 Other Projects
 - [Movie Score Predictor](https://github.com/AdamLashnuk/movie_predictor) — Predicting movie ratings using machine learning.
